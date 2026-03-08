@@ -1,0 +1,52 @@
+﻿id_recurso,recurso_name,recurso_description,recurso_url,has_pdf,has_csv,has_json
+5f9aa9fc6b6d0ab2372227ee54df1c1f,Atendimento Médico Mecânico,Tempo médio de atendimento médico e mecânico.,https://dados.antt.gov.br/dataset/atendimento-medico-mecanico,True,True,True
+5844bf1d30b8d5cfe30f7ad811ecabfb,Pontes e similares,Informações sobre pontes similares das rodovias concedidas,https://dados.antt.gov.br/dataset/pontes-similares,True,True,True
+7456c39a34f79535888ea2dfcd9c6162,Travessia de Pedestres,Informacoes sobre travessia de pedestres das rodovias concedidas,https://dados.antt.gov.br/dataset/travessia-pedestres,True,True,True
+71732c199d8d5549359d124f639ff20a,Terraplenos/Estruturas de contenção,Informações sobre  terraplenos/estruturas de contenção das rodovias concedidas,https://dados.antt.gov.br/dataset/terraplenos,True,True,True
+08647ce9c4bd58824d3893fc97bcada9,Cadastros de Investimentos dos Contratos de Concessão,Cadastros de Investimentos dos Contratos de Concessão,https://dados.antt.gov.br/dataset/cadastros-investimentos,True,True,True
+81549e380f15f19c899bc8a812c3babb,Retornos,Informações sobre retornos das rodovias concedidas,https://dados.antt.gov.br/dataset/retornos,True,True,True
+85e22cd379a76bb8d4ae002da98bbd84,Planejamento Anual de Investimentos dos Contratos de Concessão,Planejamento Anual de Investimentos dos Contratos de Concessão,https://dados.antt.gov.br/dataset/planejamento-anual,True,True,True
+01bcd74ca6976d8de508ca535b0336ad,Atendimento ao Usuário,Número de atendimentos realizados pelas concessionarias.,https://dados.antt.gov.br/dataset/atendimento-usuario,True,True,True
+f2f80e28dcc0bd86b20550cc283595a8,Áreas de Escape Implantadas,Informações sobre Áreas de Escape Implantadas,https://dados.antt.gov.br/dataset/area-escape,True,True,True
+2e2d0268645e9a44c897ca2b3ee0d17d,Alças,Informações sobre alças das rodovias concedidas,https://dados.antt.gov.br/dataset/alcas,False,True,True
+7d0e50ece20153d05c8094d7fae39c2a,Acessos,Informações sobre acessos das rodovias concedidas,https://dados.antt.gov.br/dataset/acessos-das-rodovias-concedidas,True,True,True
+b14dec79891e612aa02b69c67fc35143,Trecho Concedido,Informações sobre os trechos concedidos.,https://dados.antt.gov.br/dataset/trecho-concedido,True,True,True
+73b137ce5c378d08f5d390f0ebd36e95,Tráfego de veículos nos Equipamentos de Contagem Veicular (Sats),Informações de tráfego de veículos nos equipamentos de contagem veicular.,https://dados.antt.gov.br/dataset/volume-sat,True,True,True
+58fd335368015bf5d45ad44533828498,Cabine,Informações sobre as cabines.,https://dados.antt.gov.br/dataset/cabine,True,True,True
+050306a10f8b7f4ca00d0149053a8a39,Pista Principal,Informações sobre as pistas principais das rodovias concedidas.,https://dados.antt.gov.br/dataset/pista-principal,True,True,True
+075aa02d90a8a547d698e2ce835dbce5,Radar,Informações sobre os radares.,https://dados.antt.gov.br/dataset/radar,True,True,True
+7c57f48a4b94d248e6523f4f00739c09,SAT(Contador de Tráfego Veicular),Informações sobre os equipamentos de sensoriamento de tráfego.,https://dados.antt.gov.br/dataset/sat,True,True,True
+e1b3432cde8fef571d5c96e35b3baeed,Pista Marginal,Informações sobre as pistas marginais das rodovias concedidas.,https://dados.antt.gov.br/dataset/pista-marginal,True,True,True
+78c2595679da064484c3fb14e9e2c1c8,Praça de Pedágio,Informações sobre as praças de pedágio.,https://dados.antt.gov.br/dataset/praca-de-pedagio,True,True,True
+b6a9f3b6cf98a912dfd9022ce689b6e5,Volume de Tráfego nas Praças de Pedágio,Informações de volume de tráfego em cada praça de pedágio das rodovias concedidas.,https://dados.antt.gov.br/dataset/volume-trafego-praca-pedagio,True,True,True
+27884866c734312774ca00c2f7c56f16,Município,Informações sobre os municipios que as rodovias concediadas cruzam.,https://dados.antt.gov.br/dataset/municipio,True,True,True
+82631f4d4aaac8abfbd3832577f0ac31,Acidentes,Informações de acidentes ao longo da rodovia.,https://dados.antt.gov.br/dataset/acidentes-rodovias,True,True,False
+b38c54494cda405ba7c23e4031c02a7b,Volume de Tráfego Equivalentes nas Praças de Pedágio,Informações de volume de tráfego equivalente em cada praça.,https://dados.antt.gov.br/dataset/volume-trafego-equivalente-praca-pedagio,True,True,True
+b0039f5fb47345090ec8beab463c8155,PPV (Posto de Pesagem Veicular),Informacoes sobre os PPVs,https://dados.antt.gov.br/dataset/ppv,True,True,True
+14988a45c7d0b57ac5334366e55d54a4,PMV (Painéis de Mensagem Variável),Informações sobre os PMVS.,https://dados.antt.gov.br/dataset/pmv,True,True,True
+a1654948554b7dbdb5548777117715a5,CFTV (Circuito Fechado de Televisão),Informações sobre as CFTVS.,https://dados.antt.gov.br/dataset/cftv,True,True,True
+182bc8348f7384309d3ad32f9a5bd72f,Posto da PRF (Polícia Rodoviária Federal),Informações sobre os postos PRF.,https://dados.antt.gov.br/dataset/prf,True,True,True
+618bb8fae253a76e299f0bc8b1311af2,Acidentes por Quilômetro,Informações de acidentes por quilômetro ao longo da rodovia.,https://dados.antt.gov.br/dataset/acidentes-quilometro-rodovias,True,True,False
+9af8756ce29a887bd33ea663a7cf78b6,Tráfego de veículos nos radares de controle de velocidade,Tráfego de veículos nos radares de controle de velocidade.,https://dados.antt.gov.br/dataset/volume-radar,True,True,True
+3302a54f3d5ed02d5a7826e54f8d8dff,Recursos Operacionais,Informações dos recursos operacionais das concessionárias.,https://dados.antt.gov.br/dataset/recursos-operacionais,True,True,True
+bc54333b77155468c1058bc6eb81a749,Quantidade de Possíveis Infratores por Excesso de Velocidade nos Radares,Quantidade de possíveis infratores por excesso de velocidade nos radares por concessionária.,https://dados.antt.gov.br/dataset/quantidade-possiveis-infratores,True,True,True
+bc2bc16e7edb8595cefeb91761fa7d60,Autorização de Investimentos dos Contratos de Concessão,Autorização de Investimentos dos Contratos de Concessão,https://dados.antt.gov.br/dataset/autorizacao-investimento,True,True,True
+c5cd99f03fecf1b52d0983ceef3e8103,Acompanhamento Anual de Investimentos dos Contratos de Concessão,Acompanhamento Anual de Investimentos dos Contratos de Concessão,https://dados.antt.gov.br/dataset/acompanhamento-anual,True,True,True
+ad17b608211164b8d4d0184911ec3932,Uso do Solo,Informações sobre o uso do solo nas rodovias concedidas.,https://dados.antt.gov.br/dataset/uso-do-solo,True,True,True
+ef35364f470a1185e4b77f13703689e3,Sinalização,Informações sobre a sinalização de proibido ultrapassar e de velocidade máxima das rodovias concedidas.,https://dados.antt.gov.br/dataset/sinalizacao,True,True,True
+0b72f3d2ce3d0748bffed336f6a9a341,Quilômetro Pista Principal,Informações sobre quilômetro pista principal .,https://dados.antt.gov.br/dataset/quilometro-principal,True,True,True
+a32839cfe96b9fb130a0a47d30eede0b,Quilômetro Pista Marginal,Informações sobre quilômetro Pista marginal.,https://dados.antt.gov.br/dataset/quilometro-marginal,True,True,True
+999845a86bc41bf674d1934e50dc6efa,Fibra Ótica,Informações sobre a fibra ótica das rodovias concediadas.,https://dados.antt.gov.br/dataset/fibra-otica,True,True,True
+55336a033f811bbfcec74211496af4f6,Perfil Do Terreno,Informações sobre o tipo de perfil de terreno das rodovias concediadas.,https://dados.antt.gov.br/dataset/perfil-do-terreno,True,True,True
+f6569fdab42a0b6ca2a4f1b4ea800681,Traçado,Informações sobre o tipo de traçado das rodovias concedidas.,https://dados.antt.gov.br/dataset/tracado,True,True,True
+89747930c69c7a529a051d1caab5d346,Tipo de Pavimento,Informações sobre o tipo de pavimento das rodovias concedidas.,https://dados.antt.gov.br/dataset/tipo-de-pavimento,True,True,True
+e618ed37a14088fa60050d609f96626f,Tipo de Faixa,Informações sobre os tipos de faixas nas rodovias concedidas.,https://dados.antt.gov.br/dataset/tipo-faixa,True,True,True
+9dfd8595b158413c40aefcaf48f01403,Iluminação,Informações sobre a iluminação das rodovias concediadas.,https://dados.antt.gov.br/dataset/iluminacao,True,True,True
+f4ced565111e78bd09dcd5e712aca92c,Projetos de Concessão de Rodovias,Informações sobre os projetos com Processos de Participação e Controle Social (PPCS) abertos ou concluídos e que ainda não foram licitados.,https://dados.antt.gov.br/dataset/projeto-concessao-rodovias,True,True,True
+923cdc761c366cdcc5cfac91633d8ae9,Receita de Pedágio,Receita de pedágio das rodovias federais concedidas.,https://dados.antt.gov.br/dataset/receita-pedagio,True,True,True
+5cae93fd04edbfcbce5fc6760625f97b,Receita por Praça,Informações da receita arrecadada mensalmente em cada praça.,https://dados.antt.gov.br/dataset/receita-por-praca,True,True,True
+2c3f7b59af49106af816a3246c1e342a,Investimentos,Investimentos realizados nas rodovias federais concedidas.,https://dados.antt.gov.br/dataset/investimentos,True,True,True
+87b51c40b6754fc9743557c06a4a93f8,Custos Operacionais,Custos operacionais realizados nas rodovias federais concedidas.,https://dados.antt.gov.br/dataset/custos-operacionais,True,True,True
+29077b0bb48b5a1d892dc43ccfcb6fee,ISS Arrecadado,Informações do ISS arrecadado pelas concessionárias.,https://dados.antt.gov.br/dataset/iss-arrecadado,True,True,True
+193b476c3c9cf48129661d5a040aef66,Edificação Operacional,Informações sobre as edificações operacionais.,https://dados.antt.gov.br/dataset/edificacao-operacional,True,True,True
+47ffae0e35ceed175fb45c4963e587f8,Detecção de Altura e Estação Meteorológica,Informações sobre os detecções de altura e estação meteorológica.,https://dados.antt.gov.br/dataset/deteccao-de-altura,True,True,True
